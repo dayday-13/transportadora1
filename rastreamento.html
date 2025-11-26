@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Rastreamento de Pedido</title>
+  <link rel="stylesheet" href="estilo.css">
+  <style>
+    .rastreamento {
+      background-color: #ffffe0;
+      padding: 30px;
+      border: 2px solid #009933;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: 40px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .rastreamento h2 {
+      color: #003366;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .rastreamento input {
+      width: 100%;
+      padding: 12px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+
+    .rastreamento button {
+      background-color: #009933;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    .rastreamento button:hover {
+      background-color: #007a29;
+    }
+
+    .status {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #e6f9ff;
+      border-left: 5px solid #003366;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rastreamento de Pedido</h1>
+    <p>Acompanhe sua entrega em tempo real</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="contato.html">Contato</a>
+    <a href="pagamento.html">Pagamento</a>
+    <a href="rastreamento.html">Rastreamento</a>
+    <a href="rastreamento-por-estado.html">Onde está meu pedido?</a>
+  </nav>
+
+  <div class="rastreamento">
+    <h2>Digite o código de rastreio</h2>
+    <input type="text" id="codigo" placeholder="Ex: BR1234567890">
+    <button onclick="rastrearPedido()">Rastrear</button>
+i
+    <div class="status" id="status">
+      <h3>Status do Pedido:</h3>
+      <p>Pedido em trânsito. Previsão de entrega: 05/09/2025</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Transportadora Nacional Express</p>
+  </footer>
+
+  <script>
+    function rastrearPedido() {
+      const codigo = document.getElementById("codigo").value;
+      const statusDiv = document.getElementById("status");
+
+      if (codigo.trim() !== "") {
+        // Aqui você pode integrar com um backend futuramente
+        statusDiv.style.display = "block";
+      } else {
+        alert("Por favor, insira um código de rastreio válido.");
+      }
+    }
+  </script>
+
+</body>
+</html>

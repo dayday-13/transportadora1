@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pagamento</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Pagamento</h1>
+  </header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="contato.html">Contato</a>
+    <a href="pagamento.html">Pagamento</a>
+    <a href="rastreamento.html">Rastreamento</a>
+    <a href="rastreamento-por-estado.html">Onde está meu pedido?</a>
+  </nav>
+  <main>
+    <form>
+      <label for="nome">Nome do Cliente:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="valor">Valor do Serviço (R$):</label>
+      <input type="number" id="valor" name="valor" required>
+
+      <label for="metodo">Método de Pagamento:</label>
+      <select id="metodo" name="metodo">
+        <option>Pix</option>
+        <option>Cartão de Crédito</option>
+        <option>Boleto Bancário</option>
+      </select>
+
+      <button type="submit">Confirmar Pagamento</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2025 Transportadora Nacional Express</p>
+  </footer>
+</body>
+</html>

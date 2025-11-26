@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Rastreamento por Estado</title>
+  <link rel="stylesheet" href="estilo.css">
+  <head>
+    
+  </head>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #006600;
+      margin-bottom: 20px;
+    }
+
+    .estado {
+      border-left: 5px solid #0066cc;
+      padding: 15px;
+      margin-bottom: 15px;
+      background-color: #e6f2ff;
+      border-radius: 5px;
+    }
+
+    .estado.concluido {
+      border-left-color: #009933;
+      background-color: #e0ffe0;
+    }
+
+    .estado.pendente {
+      border-left-color: #ffcc00;
+      background-color: #fffbe6;
+    }
+
+    .estado h3 {
+      margin: 0;
+      color: #003366;
+    }
+
+    .estado p {
+      margin: 5px 0 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rastreamento do Pedido por Estado</h1>
+    <p>Acompanhe o trajeto do seu pedido pelo Brasil</p>
+  </header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="contato.html">Contato</a>
+    <a href="pagamento.html">Pagamento</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="rastreamento.html">Rastreamento</a>
+    <a href="rastreamento-por-estado.html">Onde está meu pedido?</a>
+  </nav>
+  <div class="container">
+    <h2>Status Atual</h2>
+
+    <div class="estado concluido">
+      <h3>📦 São Paulo (SP)</h3>
+      <p>Pedido coletado no centro de distribuição.</p>
+      <p><strong>Data:</strong> 01/09/2025</p>
+    </div>
+
+    <div class="estado concluido">
+      <h3>🚚 Minas Gerais (MG)</h3>
+      <p>Pedido em trânsito pela BR-381.</p>
+      <p><strong>Data:</strong> 02/09/2025</p>
+    </div>
+
+    <div class="estado concluido">
+      <h3>🏙️ Paraná (PR)</h3>
+      <p>Chegou ao centro logístico de Foz do Iguaçu.</p>
+      <p><strong>Data:</strong> 03/09/2025</p>
+    </div>
+
+    <div class="estado pendente">
+      <h3>📬 Entrega Final</h3>
+      <p>Pedido em rota para entrega no endereço do cliente.</p>
+      <p><strong>Previsão:</strong> 04/09/2025</p>
+    </div>
+  </div>
+
+  <style>
+    .voltar {
+      background-color: #0066cc;
+      color: white;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 40px;
+    }
+
+    .voltar:hover {
+      background-color: #004c99;
+    }
+  </style>
+
+</body>
+</html>
